@@ -45,3 +45,5 @@ Everything is in that one file, with no internet connection or server needed.
 ## Customizing the cards
 
 All card content is in `index.html`, in the `CARDS` list near the top of the `<script>` section. Each card has a name, strand, rarity, description, question, four answer choices, and the index of the correct answer (counting from 0). Edit or add entries and save the file.
+
+To show a card's CSTA standard on the card (the third slot under the art), add a `std` field, for example `std:'3A-AP-13'`. Cards without one show their card ID instead.
